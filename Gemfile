@@ -140,7 +140,7 @@ gem "yabeda-prometheus-mmap"
 
 gem "yabeda-puma-plugin"
 
-gem "yabeda-activerecord", "~> 0.1.1"
+gem "yabeda-activerecord", "~> 0.1.2"
 
 gem "rack-cors", "~> 3.0"
 
