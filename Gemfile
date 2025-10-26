@@ -98,7 +98,7 @@ gem "zstd-ruby", "~> 1.5"
 
 gem "solid_queue_dashboard", "~> 0.2.0"
 
-gem "simple_form", "~> 5.3"
+gem "simple_form", "~> 5.4"
 
 gem "strip_attributes", "~> 2.0"
 
