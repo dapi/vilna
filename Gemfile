@@ -134,7 +134,7 @@ gem "rb-gravatar", "~> 1.0"
 
 gem "yabeda", "~> 0.13.1"
 
-gem "yabeda-rails", "~> 0.9.0"
+gem "yabeda-rails", "~> 0.10.0"
 
 gem "yabeda-prometheus-mmap"
 
